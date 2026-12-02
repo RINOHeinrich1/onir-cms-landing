@@ -18,6 +18,8 @@ jobs:
     name: Deploy landing preprod
     runs-on: [self-hosted, onir-landing-preprod]
     steps:
+      - uses: actions/checkout@v4
+
       - name: Validate shell scripts
         run: bash -n deploy/*.sh
 
