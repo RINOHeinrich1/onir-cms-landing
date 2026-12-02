@@ -18,6 +18,9 @@ jobs:
     name: Deploy landing preprod
     runs-on: [self-hosted, onir-landing-preprod]
     steps:
+      - name: Validate shell scripts
+        run: bash -n deploy/*.sh
+
       - name: Deploy
         run: |
           set -euo pipefail
