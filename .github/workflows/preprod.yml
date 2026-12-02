@@ -40,6 +40,13 @@ jobs:
           grep -q "ONIR CMS" /tmp/landing-mg.html
           curl -fsS --retry 10 --retry-delay 3 -u "${AUTH}" -o /dev/null "${BASE}/en/features/"
           curl -fsS --retry 10 --retry-delay 3 -u "${AUTH}" -o /dev/null "${BASE}/mg/fampiasa/"
+          # Les URLs sans slash ne doivent jamais exposer le port interne (8080).
+          code="$(curl -sS -L -u "${AUTH}" -o /tmp/landing-no-slash.html -w '%{http_code}' "${BASE}/fonctionnalites")"
+          [[ "${code}" == "200" ]]
+          grep -q "Fonctionnalités chatbot" /tmp/landing-no-slash.html
+          code="$(curl -sS -L -u "${AUTH}" -o /tmp/landing-no-slash-en.html -w '%{http_code}' "${BASE}/en/features")"
+          [[ "${code}" == "200" ]]
+          grep -q "Chatbot AI features" /tmp/landing-no-slash-en.html
           curl -fsS --retry 10 --retry-delay 3 -o /tmp/landing-health.json "${BASE}/api/health"
           grep -q '"ok":true' /tmp/landing-health.json
           echo "Landing preprod smoke test OK."
