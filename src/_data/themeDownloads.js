@@ -40,9 +40,9 @@ export default {
     sha: "sha256:ed521b9ec766335f519f3d4a42739af7768d0bd0b6e84729459a789a920dc33b",
   },
   puzzle: {
-    download: "/assets/plugins/puzzle-1.1.0-beta.3.onirtech-template",
-    downloadName: "puzzle-1.1.0-beta.3.onirtech-template",
-    sha: "sha256:85a47813c9331a2a82f349d038ccc4e53eb60d226609ac0280f12254d4a9b69c",
+    download: "/assets/plugins/puzzle-2.0.0-alpha.2.onirtech-template",
+    downloadName: "puzzle-2.0.0-alpha.2.onirtech-template",
+    sha: "sha256:c4867c1b893a961a99a1f8fa21d2956dcc6abe742ea069a3211086e044cea6ad",
   },
 
 

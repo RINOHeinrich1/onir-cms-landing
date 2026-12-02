@@ -143,7 +143,7 @@
     },
     {
       "id": "puzzle",
-      "version": "v1.1.0-beta.3",
+      "version": "v2.0.0-alpha.2",
       "name": "Puzzle",
       "author": "ONIRTECH",
       "description": "A page and conversation composition engine: pages, shared regions, blocks, placements, actions and editable styles.",
@@ -152,7 +152,7 @@
         "Pages + regions",
         "Nested blocks",
         "Editor V2",
-        "117 KB"
+        "138 KB"
       ],
       "detailsText": "Official ONIR CMS template. Complete pages, regions, blocks, placements, actions and style profiles, with per-component inspection and the Editor V2 contract."
     }

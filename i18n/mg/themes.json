@@ -143,7 +143,7 @@
     },
     {
       "id": "puzzle",
-      "version": "v1.1.0-beta.3",
+      "version": "v2.0.0-alpha.2",
       "name": "Puzzle",
       "author": "ONIRTECH",
       "description": "Moteur fanamboarana pejy sy resaka : pejy, faritra zaraina, bolongana, placements, actions ary style azo ovaina.",
@@ -152,7 +152,7 @@
         "Pejy + faritra",
         "Bolongana mifanindry",
         "Editor V2",
-        "117 Ko"
+        "138 Ko"
       ],
       "detailsText": "Template ofisialy ONIR CMS. Structure feno amin'ny pejy, faritra, bolongana, placements, actions ary profil style, miaraka amin'ny inspection isaky ny component sy ny contrat Editor V2."
     }
