@@ -191,7 +191,7 @@ const openSource = {
       primaryLabel: "Voir le dépôt GitHub",
       primaryHref: "https://github.com/RINOHeinrich1/onir-cms",
       secondaryLabel: "Lire la documentation",
-      secondaryHref: "https://cms-backoffice.onirtech.com/documentation",
+      secondaryHref: "https://magic-panel.onir-cms.tech/documentation",
     },
     intro: {
       title: "Un logiciel ouvert, pas une boîte noire",
@@ -280,7 +280,7 @@ const openSource = {
       },
       {
         label: "Documentation",
-        href: "https://cms-backoffice.onirtech.com/documentation",
+        href: "https://magic-panel.onir-cms.tech/documentation",
         description: "Installation, configuration et templates.",
       },
       {
@@ -318,7 +318,7 @@ const openSource = {
       primaryLabel: "Voir GitHub",
       primaryHref: "https://github.com/RINOHeinrich1/onir-cms",
       secondaryLabel: "Lire la documentation",
-      secondaryHref: "https://cms-backoffice.onirtech.com/documentation",
+      secondaryHref: "https://magic-panel.onir-cms.tech/documentation",
     },
   },
 };

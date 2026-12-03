@@ -9,10 +9,10 @@ export default {
   ogImage: "/assets/og/onir-cms-1200x630.png",
   ogImageAlt: "ONIR CMS — CMS de chatbot open source et auto-hébergé",
   github: "https://github.com/RINOHeinrich1/onir-cms",
-  documentation: "https://cms-backoffice.onirtech.com/documentation",
+  documentation: "https://magic-panel.onir-cms.tech/documentation",
   adr: "https://github.com/RINOHeinrich1/onir-cms/tree/main/docs/adr",
-  templatesGuide: "https://cms-backoffice.onirtech.com/documentation/templates-visuels",
-  installationGuide: "https://cms-backoffice.onirtech.com/documentation/installation",
+  templatesGuide: "https://magic-panel.onir-cms.tech/documentation/templates-visuels",
+  installationGuide: "https://magic-panel.onir-cms.tech/documentation/installation",
   login: "https://magic-panel.onir-cms.tech/login",
   partnerChat: appBase
     ? `${appBase}/l/${partnerChatToken}`
@@ -25,7 +25,7 @@ export default {
   linkedin: "https://www.linkedin.com/groups/40618339/",
   facebook: "https://www.facebook.com/people/Onir-Cms/61595921202498/",
   widget: {
-    src: "https://cms-backoffice.onirtech.com/widget/v2.js",
+    src: "https://magic-panel.onir-cms.tech/widget/v2.js",
     token: "kLrv9RS6vNxdb77hDQWGLZEL7XvVgb1g",
     position: "bottom-right",
   },
