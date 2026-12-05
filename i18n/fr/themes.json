@@ -53,7 +53,7 @@
     },
     {
       "id": "natural-world",
-      "version": "v1.1.0",
+      "version": "v1.2.0",
       "name": "Natural World",
       "author": "Rinoheinrich",
       "description": "Une expérience nature immersive : couverture éditoriale, mission, impact, témoignages et conversation intégrée.",
@@ -62,7 +62,7 @@
         "Page + widget",
         "11 zones éditables",
         "Sections",
-        "1,1 Mo"
+        "1,0 Mo"
       ],
       "detailsText": "Template officiel ONIR CMS. Page éditoriale nature, sections mission, impact et témoignages, pages légales et conversation intégrée. Compatible avec le curseur d’inspection pour filtrer les variables par zone."
     },

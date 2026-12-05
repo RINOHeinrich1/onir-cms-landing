@@ -10,9 +10,9 @@ export default {
     sha: "sha256:af4d832b7d9a1e87cd9da097b32a85fe928fe191170196a646df240d0a2ee725",
   },
   "natural-world": {
-    download: "/assets/plugins/natural-world-1.1.0.onirtech-template",
-    downloadName: "natural-world-1.1.0.onirtech-template",
-    sha: "sha256:714075973c788d54112bf31e0520c5f291ea947deadd1f95c3687f75d3e75893",
+    download: "/assets/plugins/natural-world-1.2.0.onirtech-template",
+    downloadName: "natural-world-1.2.0.onirtech-template",
+    sha: "sha256:688ba2b5b2efd7c4e45e1bb824651c4cb30f4fcf28112e8030824e56c10319b8",
   },
   mandampro: {
     download: "/assets/plugins/mandampro-1.0.1.onirtech-template",

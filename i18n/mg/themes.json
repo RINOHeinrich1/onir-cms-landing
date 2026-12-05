@@ -53,7 +53,7 @@
     },
     {
       "id": "natural-world",
-      "version": "v1.1.0",
+      "version": "v1.2.0",
       "name": "Natural World",
       "author": "Rinoheinrich",
       "description": "Sehatra voajanahary manintona: sary lehibe, iraka, vokatra, fijoroana vavolombelona ary resaka tafiditra.",
@@ -62,7 +62,7 @@
         "Pejy + widget",
         "Faritra 11 azo ovaina",
         "Fizarana",
-        "1,1 Mo"
+        "1,0 Mo"
       ],
       "detailsText": "Modely ofisialy ONIR CMS. Pejy voajanahary misy fizarana iraka, vokatra sy fijoroana vavolombelona, pejy ara-dalàna ary resaka tafiditra. Mifanaraka amin’ny cursor fanaraha-maso hanasivana ny variables isaky ny faritra."
     },
