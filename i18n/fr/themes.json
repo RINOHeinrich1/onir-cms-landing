@@ -23,7 +23,7 @@
   "items": [
     {
       "id": "immersive",
-      "version": "v4.45.2",
+      "version": "v4.47.0",
       "name": "Immersive",
       "description": "Une scène 3D complète : maison d’entrée, salle, avatar, album, discussion guidée et import de pièces jointes.",
       "meta": [
@@ -31,7 +31,7 @@
         "Avatar",
         "Album",
         "Pièces jointes",
-        "3,8 Mo"
+        "4,8 Mo"
       ],
       "detailsText": "Template officiel avec assets CC0 inclus. Scène 3D, avatar TalkingHead, album, connaissances, médias, paramètres de lien et pièces jointes (CV, documents).",
       "author": "Rinoheinrich"

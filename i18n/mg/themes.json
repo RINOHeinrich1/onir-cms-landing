@@ -23,7 +23,7 @@
   "items": [
     {
       "id": "immersive",
-      "version": "v4.45.2",
+      "version": "v4.47.0",
       "name": "Immersive",
       "description": "Sehatra 3D feno: trano fidirana, efitrano, avatar, album, resaka tari-dalana ary fampidirana rakitra.",
       "meta": [
@@ -31,7 +31,7 @@
         "Avatar",
         "Album",
         "Rakitra",
-        "3,8 Mo"
+        "4,8 Mo"
       ],
       "detailsText": "Modely ofisialy misy assets CC0. Sehatra 3D, avatar TalkingHead, album, fahalalana, media, fandrindrana rohy ary rakitra (CV, antontan-taratasy).",
       "author": "Rinoheinrich"
