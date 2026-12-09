@@ -23,7 +23,7 @@
   "items": [
     {
       "id": "immersive",
-      "version": "v4.47.0",
+      "version": "v4.48.0",
       "name": "Immersive",
       "description": "Une scène 3D complète : maison d’entrée, salle, avatar, album, discussion guidée et import de pièces jointes.",
       "meta": [
@@ -38,7 +38,7 @@
     },
     {
       "id": "starter",
-      "version": "v1.7.0",
+      "version": "v1.8.2",
       "name": "Starter",
       "description": "Le template de référence : formulaire d’identification, conversation et médias.",
       "meta": [
@@ -53,7 +53,7 @@
     },
     {
       "id": "natural-world",
-      "version": "v1.2.0",
+      "version": "v1.3.0",
       "name": "Natural World",
       "author": "Rinoheinrich",
       "description": "Une expérience nature immersive : couverture éditoriale, mission, impact, témoignages et conversation intégrée.",
@@ -68,7 +68,7 @@
     },
     {
       "id": "mandampro",
-      "version": "v1.0.1",
+      "version": "v1.1.0",
       "name": "MandamPro",
       "description": "Une conversation publique inspirée de ChatGPT : formulaire, messages, recherche de fiches et médias.",
       "meta": [
@@ -83,7 +83,7 @@
     },
     {
       "id": "nuit-jade",
-      "version": "v1.3.2",
+      "version": "v1.4.0",
       "name": "Nuit & Jade",
       "author": "Anjary",
       "description": "Une conversation élégante aux tons bleu nuit, jade et cobalt : cartes arrondies, avatar et surfaces page + widget.",
@@ -98,7 +98,7 @@
     },
     {
       "id": "atelier",
-      "version": "v2.5.0",
+      "version": "v2.6.0",
       "name": "Atelier Paper",
       "author": "Anjary",
       "description": "Un template papier noir et blanc, à encoches et typographie monospace, pour une conversation éditoriale et sobre.",
@@ -113,7 +113,7 @@
     },
     {
       "id": "pop-design",
-      "version": "v2.6.6",
+      "version": "v2.7.0",
       "name": "Pop Design",
       "author": "Anjary",
       "description": "Un template pop immersif : en-tête photo, sections structurées, galerie photothèque et cartes membres.",
@@ -128,7 +128,7 @@
     },
     {
       "id": "nutri-editorial",
-      "version": "v1.5.0",
+      "version": "v1.6.0",
       "name": "Nutriva",
       "author": "Rabalantome",
       "description": "Template multipage éditorial responsive avec contrôle de confidentialité personnalisé, aligné sur la palette du thème et accessible au clavier.",
@@ -140,6 +140,20 @@
         "1,8 Mo"
       ],
       "detailsText": "Template ONIR CMS créé par Rabalantome. Site éditorial multipage pour Nutriva : hero produit, pages Découvrir, Nutrition et Support, galerie, vidéos, contrôle de confidentialité et conversation intégrée."
+    },
+    {
+      "id": "chatbot-expert-ia",
+      "version": "v1.5.2",
+      "name": "Expert IA — Gonzague Havet",
+      "description": "Template React shadcn pour un assistant expert : identité, conversation, sources conversationnelles unifiées et galerie pilotée par contrat de données.",
+      "meta": [
+        "React",
+        "Page + widget",
+        "Sources génériques",
+        "Galerie"
+      ],
+      "detailsText": "Template officiel Expert IA. Utilise message.sources pour la restitution conversationnelle et un contrat gallery indépendant, sans médiathèque historique.",
+      "author": "Rinoheinrich"
     },
     {
       "id": "puzzle",
