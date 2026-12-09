@@ -23,7 +23,7 @@
   "items": [
     {
       "id": "immersive",
-      "version": "v4.47.0",
+      "version": "v4.48.0",
       "name": "Immersive",
       "description": "Sehatra 3D feno: trano fidirana, efitrano, avatar, album, resaka tari-dalana ary fampidirana rakitra.",
       "meta": [
@@ -38,7 +38,7 @@
     },
     {
       "id": "starter",
-      "version": "v1.7.0",
+      "version": "v1.8.2",
       "name": "Starter",
       "description": "Ny modely fototra: taratasy fanamarinana, resaka ary media.",
       "meta": [
@@ -53,7 +53,7 @@
     },
     {
       "id": "natural-world",
-      "version": "v1.2.0",
+      "version": "v1.3.0",
       "name": "Natural World",
       "author": "Rinoheinrich",
       "description": "Sehatra voajanahary manintona: sary lehibe, iraka, vokatra, fijoroana vavolombelona ary resaka tafiditra.",
@@ -68,7 +68,7 @@
     },
     {
       "id": "mandampro",
-      "version": "v1.0.1",
+      "version": "v1.1.0",
       "name": "MandamPro",
       "description": "Resaka ho an’ny besinimaro misy endrika ChatGPT: taratasy, hafatra, fikarohana fiche ary media.",
       "meta": [
@@ -83,7 +83,7 @@
     },
     {
       "id": "nuit-jade",
-      "version": "v1.3.2",
+      "version": "v1.4.0",
       "name": "Nuit & Jade",
       "author": "Anjary",
       "description": "Resaka tsara tarehy miloko alina, jade sy cobalt: karatra boribory, avatar ary sehatra pejy + widget.",
@@ -98,7 +98,7 @@
     },
     {
       "id": "atelier",
-      "version": "v2.5.0",
+      "version": "v2.6.0",
       "name": "Atelier Paper",
       "author": "Anjary",
       "description": "Modely taratasy mainty sy fotsy, misy encoches sy soratra monospace, ho an’ny resaka editorial tsotra.",
@@ -113,7 +113,7 @@
     },
     {
       "id": "pop-design",
-      "version": "v2.6.6",
+      "version": "v2.7.0",
       "name": "Pop Design",
       "author": "Anjary",
       "description": "Modely pop immersive: lohape misy sary, fizarana voarindra, galerie media ary karatra mpikambana.",
@@ -128,7 +128,7 @@
     },
     {
       "id": "nutri-editorial",
-      "version": "v1.5.0",
+      "version": "v1.6.0",
       "name": "Nutriva",
       "author": "Rabalantome",
       "description": "Modely editora misy pejy maromaro, miovaova arakaraka ny efijery, misy fifehezana fiainana manokana mifanaraka amin'ny loko ary azo ampiasaina amin'ny fitendry.",
@@ -140,6 +140,20 @@
         "1,8 Mo"
       ],
       "detailsText": "Modely ONIR CMS noforonin'i Rabalantome. Sehatra editora misy pejy maromaro ho an'ny Nutriva : sary vokatra lehibe, pejy Discover, Nutrition sy Support, galerie, horonan-tsary, fifehezana fiainana manokana ary resaka tafiditra."
+    },
+    {
+      "id": "chatbot-expert-ia",
+      "version": "v1.5.2",
+      "name": "Expert IA — Gonzague Havet",
+      "description": "Template React shadcn ho an'assistant expert: identité, conversation, sources conversationnelles unifiées et galerie via contrat de données.",
+      "meta": [
+        "React",
+        "Page + widget",
+        "Sources génériques",
+        "Galerie"
+      ],
+      "detailsText": "Template officiel Expert IA. Mampiasa message.sources ho an'ny restitution conversationnelle sy contrat gallery indépendant.",
+      "author": "Rinoheinrich"
     },
     {
       "id": "puzzle",

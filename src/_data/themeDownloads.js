@@ -1,49 +1,53 @@
 export default {
-  immersive: {
-    download: "/assets/plugins/immersive-4.47.0.onirtech-template",
-    downloadName: "immersive-4.47.0.onirtech-template",
-    sha: "sha256:7291164aec35a915400fbafdc1a14da87e272304cf30ae132f8474c26722a057",
+  "immersive": {
+    download: "/assets/plugins/immersive-4.48.0.onirtech-template",
+    downloadName: "immersive-4.48.0.onirtech-template",
+    sha: "sha256:d68a5e1c3ffbb194eb37a49c637fae331b635b6202d10bfe2bb72b57bf71b02e",
   },
-  starter: {
-    download: "/assets/plugins/starter-1.7.0.onirtech-template",
-    downloadName: "starter-1.7.0.onirtech-template",
-    sha: "sha256:af4d832b7d9a1e87cd9da097b32a85fe928fe191170196a646df240d0a2ee725",
+  "starter": {
+    download: "/assets/plugins/starter-1.8.2.onirtech-template",
+    downloadName: "starter-1.8.2.onirtech-template",
+    sha: "sha256:ca54fa8e7d967edc5c97b5e78cf7010da939f8cdfa0387cd274c03859aeb054e",
   },
   "natural-world": {
-    download: "/assets/plugins/natural-world-1.2.0.onirtech-template",
-    downloadName: "natural-world-1.2.0.onirtech-template",
-    sha: "sha256:688ba2b5b2efd7c4e45e1bb824651c4cb30f4fcf28112e8030824e56c10319b8",
+    download: "/assets/plugins/natural-world-1.3.0.onirtech-template",
+    downloadName: "natural-world-1.3.0.onirtech-template",
+    sha: "sha256:7e1b4cd6188c6846908f03b439f224b1892dcfd296da95070de122b720c7a780",
   },
-  mandampro: {
-    download: "/assets/plugins/mandampro-1.0.1.onirtech-template",
-    downloadName: "mandampro-1.0.1.onirtech-template",
-    sha: "sha256:469527635e8adc4e603582f686f14d67cb4ee5a5ca5a8add18e20e364c60b69f",
+  "mandampro": {
+    download: "/assets/plugins/mandampro-1.1.0.onirtech-template",
+    downloadName: "mandampro-1.1.0.onirtech-template",
+    sha: "sha256:00422088533178e1799d5b3e313e9a66fa92942f44e0a4963556f15b152a8b04",
   },
   "nuit-jade": {
-    download: "/assets/plugins/nuit-jade-1.3.2.onirtech-template",
-    downloadName: "nuit-jade-1.3.2.onirtech-template",
-    sha: "sha256:119204dd1ccb1969ec4d034e4209d74974b65f2e6171286c6f08e655bb77ceca",
+    download: "/assets/plugins/nuit-jade-1.4.0.onirtech-template",
+    downloadName: "nuit-jade-1.4.0.onirtech-template",
+    sha: "sha256:e90ef37e02d0840b705b17c68869155dc89239ea26cfd637324c1b10991f83ae",
+  },
+  "atelier": {
+    download: "/assets/plugins/chatbot-atelier-2.6.0.onirtech-template",
+    downloadName: "chatbot-atelier-2.6.0.onirtech-template",
+    sha: "sha256:d7d4b740f7a64f6103e3248dccf665564fe610bb2d0d2c9a0d36526aba77401c",
   },
   "pop-design": {
-    download: "/assets/plugins/pop-design-2.6.6.onirtech-template",
-    downloadName: "pop-design-2.6.6.onirtech-template",
-    sha: "sha256:637714d481282bf03b944d649d61722a02bafc1339e0fdf6ad08d9377669b99d",
-  },
-  atelier: {
-    download: "/assets/plugins/atelier-2.5.0.onirtech-template",
-    downloadName: "atelier-2.5.0.onirtech-template",
-    sha: "sha256:e9b0784cb54af96fdd6e47207a4d738e56f21b616fe40fb4434a6ac70f0f3b10",
+    download: "/assets/plugins/pop-design-2.7.0.onirtech-template",
+    downloadName: "pop-design-2.7.0.onirtech-template",
+    sha: "sha256:12f26901463c0d6d7b9b42f73b9ccb7f63e994fdf79521a4807b2378338da02f",
   },
   "nutri-editorial": {
-    download: "/assets/plugins/nutri-editorial-1.5.0.onirtech-template",
-    downloadName: "nutri-editorial-1.5.0.onirtech-template",
-    sha: "sha256:318c956028988d7ffe6805c0099e5575cd8f974f2be7a80cf9eaf8ad3ab1eed9",
+    download: "/assets/plugins/nutri-editorial-1.6.0.onirtech-template",
+    downloadName: "nutri-editorial-1.6.0.onirtech-template",
+    sha: "sha256:cfe057fd7e1056b72ee067d4da1481fd68b205f929675478c122ebaf7717be84",
   },
-  puzzle: {
+  "chatbot-expert-ia": {
+    download: "/assets/plugins/chatbot-expert-ia-1.5.2.onirtech-template",
+    downloadName: "chatbot-expert-ia-1.5.2.onirtech-template",
+    sha: "sha256:53436d15421f0ab3f4d9f6c132c816c77df03496b6b9d38d03c1d2c9a5c059f5",
+  },
+  "puzzle": {
     download: "/assets/plugins/puzzle-2.0.0-alpha.2.onirtech-template",
     downloadName: "puzzle-2.0.0-alpha.2.onirtech-template",
     sha: "sha256:c4867c1b893a961a99a1f8fa21d2956dcc6abe742ea069a3211086e044cea6ad",
   },
-
 
 };
