@@ -116,6 +116,7 @@
 </section>
 {% endif %}
 
+{% if pricingMarket != "INT" %}
 <dialog class="rdv-dialog subscribe-dialog" id="subscribe-dialog" data-api="{{ site.commercialApi }}" data-free-lead="{{ t.pricing.subscription.freeSuccessLead }}" data-free-instructions="{{ t.pricing.subscription.freeInstructions }}" data-affiliate-applied="{{ t.pricing.subscription.affiliateApplied }}" data-affiliate-invalid="{{ t.pricing.subscription.affiliateInvalid }}" data-affiliate-checking="{{ t.pricing.subscription.affiliateChecking }}" data-affiliate-network-error="{{ t.pricing.subscription.affiliateNetworkError }}" aria-labelledby="subscribe-title">
   <div class="rdv-head">
     <div>
@@ -192,6 +193,7 @@
     <button class="btn btn-ghost" type="button" data-subscribe-close>{{ t.pricing.subscription.close }}</button>
   </div>
 </dialog>
+{% endif %}
 
 <dialog class="rdv-dialog" id="rdv-chat" data-whatsapp="{{ site.whatsappUrl }}" aria-labelledby="rdv-title">
   <div class="rdv-head">
@@ -217,7 +219,7 @@
     </label>
     <label class="rdv-field">
       <span class="rdv-bubble">{{ t.pricing.appointment.budget }}</span>
-      <input name="budget" type="text" placeholder="Ar / mois">
+      <input name="budget" type="text" placeholder="{% if pricingMarket == 'INT' %}EUR / mois{% else %}Ar / mois{% endif %}">
     </label>
     <label class="rdv-field">
       <span class="rdv-bubble">{{ t.pricing.appointment.timeline }}</span>
