@@ -5,9 +5,9 @@ export default {
     sha: "sha256:d68a5e1c3ffbb194eb37a49c637fae331b635b6202d10bfe2bb72b57bf71b02e",
   },
   "starter": {
-    download: "/assets/plugins/starter-1.10.0.onirtech-template",
-    downloadName: "starter-1.10.0.onirtech-template",
-    sha: "sha256:5875888b5d8d61d41992729cbbeabe33247cdf206904890db9abc793745c95b2",
+    download: "/assets/plugins/starter-1.10.1.onirtech-template",
+    downloadName: "starter-1.10.1.onirtech-template",
+    sha: "sha256:9ae6fd0c5c30d9c659083d8f156e24afdde9959dfe4fc3d14e3efc847ff79a2e",
   },
   "natural-world": {
     download: "/assets/plugins/natural-world-1.3.0.onirtech-template",
