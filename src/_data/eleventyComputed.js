@@ -67,6 +67,7 @@ export default {
   },
   showWidget: (data) => data.showWidget ?? true,
   canonical: (data) => {
+    if (data.canonicalPath) return `${data.site.baseUrl}${data.canonicalPath}`;
     if (!data.pageKey || data.pageKey === "notFound") return null;
     if (data.pageKey === "seoPage" && data.seoPage) return `${data.site.baseUrl}${data.seoPage.route}`;
     if (data.pageKey === "article") return `${data.site.baseUrl}${data.page.url}`;
@@ -82,6 +83,7 @@ export default {
     return `${data.site.baseUrl}${data.locale?.routes?.[data.pageKey] ?? "/"}`;
   },
   alternates: (data) => {
+    if (data.noAlternates) return [];
     if (!data.pageKey || data.pageKey === "notFound" || data.pageKey === "article") return [];
     if (data.pageKey === "seoPage" && data.seoPage) return data.seoPage.alternates ?? [];
     if (data.pageKey === "articles") return [];

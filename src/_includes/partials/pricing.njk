@@ -22,13 +22,15 @@
     </article>
     {% endif %}
 
+    {% if pricingMarket != "INT" %}
     <article class="price-card price-card-featured" data-cloud-only>
       <span class="price-tag">{{ t.pricing.cloud.badge }}</span>
       <h3>{{ t.pricing.cloud.title }}</h3>
       <p>{{ t.pricing.cloud.lead }}</p>
       <p class="price-empty">{{ t.pricing.cloud.detail }}</p>
-      <a class="btn btn-accent" href="{{ locale.routes.pricing }}#offres-cloud">{{ t.pricing.cloud.cta }}</a>
+      <a class="btn btn-accent" href="{% if pageKey == 'pricing' %}#offres-cloud{% else %}/tarifs/madagascar/#offres-cloud{% endif %}">{{ t.pricing.cloud.cta }}</a>
     </article>
+    {% endif %}
 
     <article class="price-card">
       <span class="price-tag">{{ t.pricing.enterprise.badge }}</span>
@@ -52,7 +54,7 @@
   </div>
 </section>
 
-{% if pageKey == "pricing" %}
+{% if pageKey == "pricing" and pricingMarket != "INT" %}
 <section class="section wrap cloud-offers-section" id="offres-cloud" data-cloud-only data-pricing-live data-locale="{{ locale.code }}">
   <script type="application/json" data-pricing-i18n>{{ t.pricing | dump | safe }}</script>
   <div class="section-head">

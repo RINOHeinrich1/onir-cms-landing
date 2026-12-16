@@ -6,7 +6,7 @@
   <title>{{ p.meta.title }}</title>
   <meta name="description" content="{{ p.meta.description }}" />
   {% if canonical %}<link rel="canonical" href="{{ canonical }}" />{% endif %}
-  {% if p.meta.robots or (pageKey == "articles" and locale.code != "fr") %}<meta name="robots" content="{{ p.meta.robots or 'noindex, follow' }}" />{% endif %}
+  {% if p.meta.robots or noindex or (pageKey == "articles" and locale.code != "fr") %}<meta name="robots" content="{{ p.meta.robots or (noindex and 'noindex, follow') or 'noindex, follow' }}" />{% endif %}
   <meta property="og:type" content="{{ 'article' if pageKey == 'article' else 'website' }}" />
   <meta property="og:locale" content="{{ locale.ogLocale }}" />
   {% for alt in alternates %}{% if alt.code != locale.code %}<meta property="og:locale:alternate" content="{{ alt.ogLocale }}" />{% endif %}{% endfor %}
@@ -23,7 +23,7 @@
   <meta name="twitter:image" content="{{ socialImage | absoluteUrl(site.baseUrl) }}" />
   <meta name="theme-color" content="#f4f1e5" />
   {% for alt in alternates %}<link rel="alternate" hreflang="{{ alt.hreflang }}" href="{{ alt.href }}" />{% endfor %}
-  {% if (pageKey == "theme" or pageKey == "useCase") and alternates.length %}<link rel="alternate" hreflang="x-default" href="{{ alternates[0].href }}" />{% elif pageKey != "notFound" and pageKey != "article" and pageKey != "articles" and pageKey != "seoPage" %}<link rel="alternate" hreflang="x-default" href="{{ site.baseUrl }}{{ allLocales[0].routes[pageKey] }}" />{% endif %}
+  {% if (pageKey == "theme" or pageKey == "useCase") and alternates.length %}<link rel="alternate" hreflang="x-default" href="{{ alternates[0].href }}" />{% elif not noAlternates and pageKey != "notFound" and pageKey != "article" and pageKey != "articles" and pageKey != "seoPage" %}<link rel="alternate" hreflang="x-default" href="{{ site.baseUrl }}{{ allLocales[0].routes[pageKey] }}" />{% endif %}
   {% for href in css %}<link rel="stylesheet" href="{{ href }}" />{% endfor %}
   {% for href in deferCss %}<link rel="stylesheet" href="{{ href }}" media="print" onload="this.media='all'" />
   <noscript><link rel="stylesheet" href="{{ href }}" /></noscript>{% endfor %}

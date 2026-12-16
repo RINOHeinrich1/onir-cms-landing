@@ -1,6 +1,7 @@
 ---
 layout: layouts/base.njk
 pageKey: pricing
+pricingMarket: INT
 headerVariant: v2
 css:
   - /assets/css/landing-v2.css?v=21
@@ -11,7 +12,6 @@ bodyScripts:
   - /assets/js/pricing-live.js?v=1
   - /assets/js/pricing-duration.js?v=2
   - /assets/js/pricing-top-carousel.js?v=3
-  - /assets/js/market-switch.js?v=1
 showWidget: true
 pagination:
   data: locales
@@ -25,21 +25,6 @@ permalink: "{{ locale.routes.pricing }}index.html"
   <p class="hero-lead">{{ t.pricing.support.lead }}</p>
 </section>
 
-<div class="wrap market-switch" data-market-switch>
-  <span class="market-switch-label">{{ t.pricing.market.label }}</span>
-  <button class="market-button is-active" data-market="MG" type="button">{{ t.pricing.market.madagascar }}</button>
-  <button class="market-button" data-market="INTL" type="button">{{ t.pricing.market.international }}</button>
-</div>
-
-<div class="wrap market-notice" data-madagascar-only>
-  <strong>{{ t.pricing.market.cloudTitle }}</strong>
-  <p>{{ t.pricing.market.cloudLead }} <a href="?market=international">{{ t.pricing.market.internationalLink }}</a></p>
-</div>
-
-<div class="wrap market-notice" data-international-only>
-  <strong>{{ t.pricing.market.cloudTitle }}</strong>
-  <p>{{ t.pricing.market.cloudLead }}</p>
-</div>
 
 {% include "partials/pricing.njk" %}
 
