@@ -38,7 +38,7 @@
     },
     {
       "id": "starter",
-      "version": "v1.8.2",
+      "version": "v1.10.0",
       "name": "Starter",
       "description": "Ny modely fototra: taratasy fanamarinana, resaka ary media.",
       "meta": [
@@ -46,7 +46,7 @@
         "Chat",
         "Media",
         "Faritra 5 azo ovaina",
-        "81 Ko"
+        "94 Ko"
       ],
       "detailsText": "Ny modely fototra misy cursor fanaraha-maso: lohapejy, fandraisana, resaka, mpandefa ary launcher.",
       "author": "Rinoheinrich"

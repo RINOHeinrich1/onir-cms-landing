@@ -38,7 +38,7 @@
     },
     {
       "id": "starter",
-      "version": "v1.8.2",
+      "version": "v1.10.0",
       "name": "Starter",
       "description": "Le template de référence : formulaire d’identification, conversation et médias.",
       "meta": [
@@ -46,7 +46,7 @@
         "Chat",
         "Médias",
         "5 zones éditables",
-        "81 Ko"
+        "94 Ko"
       ],
       "detailsText": "Le template de référence avec curseur d’inspection : header, bienvenue, conversation, composeur et launcher.",
       "author": "Rinoheinrich"

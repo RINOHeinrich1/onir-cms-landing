@@ -38,7 +38,7 @@
     },
     {
       "id": "starter",
-      "version": "v1.8.2",
+      "version": "v1.10.0",
       "name": "Starter",
       "description": "The reference template: identification form, conversation and media.",
       "meta": [
