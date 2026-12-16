@@ -245,7 +245,7 @@ const openSource = {
         title: "Un écosystème visuel",
         paragraphs: [
           "ONIR CMS propose des templates pour adapter l’interface d’un assistant à un usage ou à une identité visuelle. Les templates publiés sont accessibles depuis le catalogue.",
-          "Puzzle est un exemple de template destiné à une expérience de chatbot. Les templates ne remplacent pas le contenu : ils donnent une structure et une direction visuelle.",
+          "Les templates ne remplacent pas le contenu : ils donnent une structure et une direction visuelle.",
         ],
       },
       {

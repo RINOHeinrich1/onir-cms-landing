@@ -154,21 +154,6 @@
       ],
       "detailsText": "Template officiel Expert IA. Utilise message.sources pour la restitution conversationnelle et un contrat gallery indépendant, sans médiathèque historique.",
       "author": "Rinoheinrich"
-    },
-    {
-      "id": "puzzle",
-      "version": "v2.0.0-alpha.2",
-      "name": "Puzzle",
-      "author": "ONIRTECH",
-      "description": "Un moteur de composition de pages et de conversation : pages, régions partagées, blocs, placements, actions et styles éditables.",
-      "meta": [
-        "Composition",
-        "Pages + régions",
-        "Blocs imbriqués",
-        "Editor V2",
-        "138 Ko"
-      ],
-      "detailsText": "Template officiel ONIR CMS. Structure complète pages, régions, blocs, placements, actions et profils de style, avec inspection par composant et contrat Editor V2."
     }
   ],
   "install": {

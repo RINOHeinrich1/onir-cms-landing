@@ -154,21 +154,6 @@
       ],
       "detailsText": "Official Expert IA template. Uses message.sources for conversational restitution and an independent gallery contract, without the legacy media library.",
       "author": "Rinoheinrich"
-    },
-    {
-      "id": "puzzle",
-      "version": "v2.0.0-alpha.2",
-      "name": "Puzzle",
-      "author": "ONIRTECH",
-      "description": "A page and conversation composition engine: pages, shared regions, blocks, placements, actions and editable styles.",
-      "meta": [
-        "Composition",
-        "Pages + regions",
-        "Nested blocks",
-        "Editor V2",
-        "138 KB"
-      ],
-      "detailsText": "Official ONIR CMS template. Complete pages, regions, blocks, placements, actions and style profiles, with per-component inspection and the Editor V2 contract."
     }
   ],
   "install": {

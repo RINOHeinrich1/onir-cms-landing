@@ -154,21 +154,6 @@
       ],
       "detailsText": "Template officiel Expert IA. Mampiasa message.sources ho an'ny restitution conversationnelle sy contrat gallery indépendant.",
       "author": "Rinoheinrich"
-    },
-    {
-      "id": "puzzle",
-      "version": "v2.0.0-alpha.2",
-      "name": "Puzzle",
-      "author": "ONIRTECH",
-      "description": "Moteur fanamboarana pejy sy resaka : pejy, faritra zaraina, bolongana, placements, actions ary style azo ovaina.",
-      "meta": [
-        "Famoronana",
-        "Pejy + faritra",
-        "Bolongana mifanindry",
-        "Editor V2",
-        "138 Ko"
-      ],
-      "detailsText": "Template ofisialy ONIR CMS. Structure feno amin'ny pejy, faritra, bolongana, placements, actions ary profil style, miaraka amin'ny inspection isaky ny component sy ny contrat Editor V2."
     }
   ],
   "install": {
