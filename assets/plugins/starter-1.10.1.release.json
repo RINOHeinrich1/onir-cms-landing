@@ -1,0 +1,21 @@
+{
+  "id": "starter",
+  "version": "1.10.1",
+  "hostProtocol": "onirtech.template-host.v1",
+  "sha256": "9ae6fd0c5c30d9c659083d8f156e24afdde9959dfe4fc3d14e3efc847ff79a2e",
+  "files": [
+    "onirtech.template.json",
+    "preview.png",
+    "src/blocks.js",
+    "src/index.js",
+    "src/message-view.js",
+    "src/rich-content.js",
+    "src/source-renderer.js",
+    "src/sources.js",
+    "src/widget.js",
+    "tests/blocks.test.mjs",
+    "tests/source-renderer.test.mjs",
+    "tests/sources-browser.html",
+    "tests/sources.test.mjs"
+  ]
+}
