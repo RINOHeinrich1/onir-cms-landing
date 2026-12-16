@@ -147,11 +147,6 @@ const chatbotMadagascar = {
         description: "Les offres Cloud et leurs limites, en ariary.",
       },
       {
-        label: "Thème Puzzle",
-        href: "/themes/puzzle/",
-        description: "Un template pour présenter une expérience de chatbot.",
-      },
-      {
         label: "Comprendre les templates",
         href: "/articles/comprendre-templates-utilisateur/",
         description: "Comment personnaliser l’interface d’un assistant.",

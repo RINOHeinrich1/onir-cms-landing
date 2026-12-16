@@ -44,10 +44,5 @@ export default {
     downloadName: "chatbot-expert-ia-1.5.2.onirtech-template",
     sha: "sha256:53436d15421f0ab3f4d9f6c132c816c77df03496b6b9d38d03c1d2c9a5c059f5",
   },
-  "puzzle": {
-    download: "/assets/plugins/puzzle-2.0.0-alpha.2.onirtech-template",
-    downloadName: "puzzle-2.0.0-alpha.2.onirtech-template",
-    sha: "sha256:c4867c1b893a961a99a1f8fa21d2956dcc6abe742ea069a3211086e044cea6ad",
-  },
 
 };
