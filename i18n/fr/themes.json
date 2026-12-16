@@ -38,7 +38,7 @@
     },
     {
       "id": "starter",
-      "version": "v1.10.1",
+      "version": "v1.10.2",
       "name": "Starter",
       "description": "Le template de référence : formulaire d’identification, conversation et médias.",
       "meta": [
